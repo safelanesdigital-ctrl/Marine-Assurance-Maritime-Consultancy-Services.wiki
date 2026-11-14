@@ -50,8 +50,4 @@ Safe Lanes supports maritime organisations in strengthening operational standard
 
 **Website:** https://safe-lanes.com/
 
-Explore our marine assurance and maritime consultancy services to learn how Safe Lanes can support your maritime operations.
-
-## SEO Keywords
-
-Marine Assurance, Maritime Consultancy, Marine Consultancy Services, Maritime Safety Consultancy, Maritime Audit Services, Marine Audit Services, Vessel Assurance Services, Maritime Compliance Services, TMSA Audit, Navigation Audit Services, VDR Analysis Services, Maritime Risk Management, Marine Safety Services.
+Explore our marine assurance and maritime consultancy services to learn how Safe Lanes can support your maritime operations. Visit: https://safe-lanes.com/
